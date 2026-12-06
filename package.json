@@ -6,6 +6,6 @@
     "start": "node bot.js"
   },
   "dependencies": {
-    "bedrock-protocol": "^1.39.0"
+    "bedrock-protocol": "*"
   }
 }
